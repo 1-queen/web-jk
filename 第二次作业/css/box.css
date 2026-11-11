@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* 外层绿色圆点盒子 */
+.box {
+    width: 420px;
+    background-color: #96d85c;
+    background-image: radial-gradient(#b9e888 10%, transparent 11%);
+    background-size: 20px 20px;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+/* 白色内容容器 */
+.content {
+    background: #fff;
+    padding: 16px;
+    border-radius: 8px;
+}
+ul {
+    list-style: none;
+}
+ul li {
+    list-style: none;
+    height: 48px;
+    line-height: 48px;
+    border-bottom: 2px dashed #ccc;
+    background: url(../images/tb.gif) no-repeat 6px center;
+    padding-left: 24px;
+    background-size: 15px;
+}
+ul li:last-child {
+    border-bottom: none;
+}
+h1 {
+    color: #fff;
+    border-left: 5px solid #bbeb2c;
+    padding-left: 10px;
+    height: 36px;
+    line-height: 33px;
+    margin-bottom: 30px;
+}
+ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #333;
+}
+ul li a:hover {
+    font-weight: bold;
+    color: #739311;
+    text-shadow: 0px 0px 3px #bbeb2c;
+}
