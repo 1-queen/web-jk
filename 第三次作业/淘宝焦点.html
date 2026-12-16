@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>轮播焦点图作业</title>
+    <style>
+        /* 清除默认样式 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        ul {
+            list-style: none;
+        }
+        a {
+            text-decoration: none;
+        }
+
+        /* 父盒子 tb-promo：子绝父相 → 父级relative，占有文档流位置 */
+        .tb-promo {
+            position: relative;  /* 父：相对定位 */
+            width: 520px;
+            height: 280px;
+            margin: 100px auto; /* 盒子水平居中 */
+            background-color: #ccc;
+        }
+        .tb-promo img {
+            width: 100%;
+            height: 100%;
+            /* 这里替换为你的轮播图片 */
+        }
+
+        /* 左右箭头按钮：子元素 absolute 绝对定位（脱标） */
+        .prev, .next {
+            position: absolute;
+            top: 50%;
+            /* 绝对定位垂直居中算法：自身高度一半往上移 */
+            margin-top: -15px;
+            width: 20px;
+            height: 30px;
+            background-color: rgba(0,0,0,0.3);
+            color: #fff;
+            text-align: center;
+            line-height: 30px;
+            z-index: 99; /* 提高层级，压在图片上方 */
+        }
+        .prev {
+            left: 0;
+            border-radius: 0 15px 15px 0;
+        }
+        .next {
+            right: 0;
+            border-radius: 15px 0 0 15px;
+        }
+
+        /* 底部小圆点导航 promo-nav */
+        .promo-nav {
+            position: absolute;
+            bottom: 10px;
+            left: 50%;
+            margin-left: -44px; /* 整个ul宽度一半，实现ul水平居中 */
+        }
+        .promo-nav li {
+            float: left;
+            width: 8px;
+            height: 8px;
+            border: 1px solid #fff;
+            border-radius: 50%;
+            margin: 0 4px;
+        }
+        /* 当前激活小圆点 */
+        .promo-nav li.current {
+            background-color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <!-- 轮播大容器 -->
+    <div class="tb-promo">
+        <img src="../img/t1.jpg" alt="轮播图">
+        <!-- 左箭头 -->
+        <a href="#" class="prev">&lt;</a>
+        <!-- 右箭头 -->
+        <a href="#" class="next">&gt;</a>
+        <!-- 底部小圆点 -->
+        <ul class="promo-nav">
+            <li class="current"></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </div>
+</body>
+</html>

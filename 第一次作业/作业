@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小米页面布局</title>
+    <link rel="stylesheet" href="css/mi.css">
+</head>
+<body>
+    <div class="m" id="phone">
+    </div>
+    <div class="m" id="zncd">
+        <div class="top">
+            <div class="name">智能穿戴</div>
+            <div class="more"><a href="">查看更多>></a></div>
+        </div>
+        <div class="main">
+            <div class="left">
+                <ul>
+                    <li><a href=""><img src="images/fb0f550c36d089d58ad7708ad6d0733"></a></li>
+                </ul>
+            </div>
+            <div class="right">
+                <ul>
+                    <li>
+                        <a href="">
+                            <div class="pic"><img src="images/73A63D4B21258C23C2BB1"></div>
+                            <div class="text">
+                                <h4>fewfjkjgekjek</h4>
+                                <p>风味咖啡接地开关进度款</p>
+                                <p class="price">3999元起</p>
+                            </div>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <div class="pic"><img src="images/73A63D4B21258C23C2BB1"></div>
+                            <div class="text">
+                                <h4>fewfjkjgekjek</h4>
+                                <p>风味咖啡接地开关进度款</p>
+                                <p class="price">3999元起</p>
+                            </div>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <div class="pic"><img src="images/73A63D4B21258C23C2BB1"></div>
+                            <div class="text">
+                                <h4>fewfjkjgekjek</h4>
+                                <p>风味咖啡接地开关进度款</p>
+                                <p class="price">3999元起</p>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
