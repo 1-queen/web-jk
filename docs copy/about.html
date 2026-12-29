@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111a2d">
+  <meta name="description" content="关于本站：月满人间的制作说明、技术点清单、素材与音乐来源、联系方式与版权声明。">
+  <title>关于本站 | 月满人间 · 中秋团圆文化记</title>
+  <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="月满人间首页">
+      <span class="brand-mark" aria-hidden="true">月</span>
+      <span>月满人间<small>中秋团圆文化记</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">目录</button>
+    <nav class="site-nav" id="site-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="origin.html">中秋溯源</a>
+      <a href="mooncake.html">月饼食事</a>
+      <a href="gallery.html">影像与短片</a>
+      <a href="wishes.html">月下寄语</a>
+      <a href="about.html" aria-current="page">关于本站</a>
+    </nav>
+    <a class="header-note" href="wishes.html">写一句祝福 <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="page-hero page-hero--about">
+      <div class="section-wrap">
+        <nav class="breadcrumb" aria-label="面包屑导航">
+          <a href="index.html">首页</a><span>关于本站</span>
+        </nav>
+        <h1>关于本站</h1>
+        <p>一个以「中秋 · 团圆」为主题的文化科普站点，共 6 个页面、原生 HTML/CSS/JavaScript 手写完成。</p>
+      </div>
+    </section>
+
+    <!-- ===== 制作信息 ===== -->
+    <section class="light-section">
+      <div class="section-wrap prose-block">
+        <div class="prose-grid">
+          <div class="reveal">
+            <div class="section-kicker"><span>01</span> ABOUT THE PROJECT</div>
+            <h2>为什么做这一页<br><em>关于月亮的小站？</em></h2>
+            <p>中秋是中国最有「家庭感」的传统节日之一，但它的来历与习俗往往被一句「吃月饼」概括掉。本站把中秋拆成四块内容：来历与习俗、月饼的流派、影像记录、以及每个人都能参与的祝福留言。</p>
+            <p>整站采用深蓝夜空与月金色两种主色，标题使用宋体（Noto Serif SC），正文使用黑体（Noto Sans SC），以「夜 · 月 · 纸」的对比建立页面层次。</p>
+          </div>
+          <div class="reveal">
+            <h3>制作人员</h3>
+            <ul class="plain-list">
+              <li>页面设计与前端实现：数字媒体技术 1 班 · 林清和</li>
+              <li>文案与图文整理：同上</li>
+              <li>插画、歌曲与短片：本站原创制作（生成式 AI 辅助，见 ai.txt）</li>
+            </ul>
+            <h3 style="margin-top:1.4rem;">联系方式</h3>
+            <ul class="plain-list">
+              <li>邮箱：<a href="mailto:linqinghe@example.com">linqinghe@example.com</a></li>
+              <li>课程：Web 前端开发（期末考核作品）</li>
+              <li>说明：本站为学习作品，不涉及任何商业用途</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 技术点清单 ===== -->
+    <section class="dark-section" style="padding:clamp(3rem,7vw,5rem) 0;">
+      <div class="section-wrap">
+        <div class="section-kicker section-kicker-light"><span>02</span> TECH CHECKLIST</div>
+        <h2 class="reveal">本站用到的技术点</h2>
+        <div class="prose-grid" style="margin-top:1.6rem;">
+          <div class="reveal">
+            <ol class="steps" style="color:#c2ccdb;">
+              <li>站点结构：<code>images / css / audio / video</code> 四个资源目录，主页 <code>index.html</code>，其余页面英文命名。</li>
+              <li>布局：Div + CSS，弹性布局（flex）与网格布局（grid）为主，图片环绕使用浮动（float）实现。</li>
+              <li>样式表：单一样式表 <code>css/style.css</code>，含 CSS 变量、盒模型、边框、背景渐变、hover 过渡。</li>
+              <li>表格：中秋习俗对照表（caption / thead / tbody / tfoot / colspan）。</li>
+              <li>列表：赏月流程使用有序列表，月饼口味与中秋意象使用无序列表。</li>
+              <li>表单控件：文本框、下拉框、多行文本、单选、复选、提交与重置按钮。</li>
+              <li>多媒体：HTML5 <code>audio</code> 播放原创歌曲，<code>video</code> 播放自制短片。</li>
+              <li>动画：CSS keyframes（音频跳动条、留言浮入）与 JavaScript 滚动淡入（IntersectionObserver）。</li>
+              <li>交互：移动端菜单、音频播放与进度拖动、留言发布、版权年份自动更新。</li>
+            </ol>
+          </div>
+          <div class="reveal">
+            <h3>页面清单</h3>
+            <ul class="plain-list" style="color:#c2ccdb;">
+              <li><a href="index.html">index.html</a> — 首页：主视觉、三个栏目入口、音频播放</li>
+              <li><a href="origin.html">origin.html</a> — 中秋溯源：习俗对照表、时间轴、赏月流程</li>
+              <li><a href="mooncake.html">mooncake.html</a> — 月饼食事：流派卡片、分食讲究</li>
+              <li><a href="gallery.html">gallery.html</a> — 影像与短片：图片墙、短片播放</li>
+              <li><a href="wishes.html">wishes.html</a> — 月下寄语：表单与留言墙</li>
+              <li><a href="about.html">about.html</a> — 关于本站：制作说明与素材来源</li>
+            </ul>
+            <p style="margin-top:1.2rem;font-size:0.84rem;color:#9fabbd;">所有提示词与生成记录整理在站点根目录的 <code>ai.txt</code> 中。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 素材与版权 ===== -->
+    <section class="light-section">
+      <div class="section-wrap prose-block">
+        <div class="section-kicker"><span>03</span> CREDITS &amp; LICENSE</div>
+        <h2 class="reveal">素材来源与版权声明</h2>
+        <p class="reveal" style="color:#3f4a5d;max-width:44rem;">站内插画、歌曲与短片为本站原创制作；实景照片来自 Wikimedia Commons，均标注作者与许可协议，仅用于课程学习与展示。</p>
+
+        <div class="table-wrap reveal">
+          <table class="facts-table">
+            <caption>素材来源清单</caption>
+            <thead>
+              <tr>
+                <th scope="col">素材</th>
+                <th scope="col">文件</th>
+                <th scope="col">来源 / 作者</th>
+                <th scope="col">许可</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">中秋夜景插画</th>
+                <td>images/hero-moon.jpg</td>
+                <td>本站原创（生成式 AI 辅助绘制）</td>
+                <td>本站所有</td>
+              </tr>
+              <tr>
+                <th scope="row">庭院祭月插画</th>
+                <td>images/courtyard-moon.jpg</td>
+                <td>本站原创（生成式 AI 辅助绘制）</td>
+                <td>本站所有</td>
+              </tr>
+              <tr>
+                <th scope="row">放花灯插画</th>
+                <td>images/wishes-lantern.jpg</td>
+                <td>本站原创（生成式 AI 辅助绘制）</td>
+                <td>本站所有</td>
+              </tr>
+              <tr>
+                <th scope="row">北京中秋灯会</th>
+                <td>images/festival-beijing.jpg</td>
+                <td>Wikimedia Commons</td>
+                <td>见原页面</td>
+              </tr>
+              <tr>
+                <th scope="row">月饼</th>
+                <td>images/mooncake.jpg</td>
+                <td>Wikimedia Commons · Lybil BER</td>
+                <td>CC BY-SA 3.0</td>
+              </tr>
+              <tr>
+                <th scope="row">中秋月亮</th>
+                <td>images/moon.jpg</td>
+                <td>Wikimedia Commons · YikyuenG</td>
+                <td>CC0</td>
+              </tr>
+              <tr>
+                <th scope="row">香港中秋灯笼</th>
+                <td>images/lanterns-hk.jpg</td>
+                <td>Wikimedia Commons · doctorho</td>
+                <td>CC BY-SA 2.0</td>
+              </tr>
+              <tr>
+                <th scope="row">中秋月饼（分食）</th>
+                <td>images/mooncake-2.jpg</td>
+                <td>Wikimedia Commons · Geoffreyrabbit</td>
+                <td>CC BY-SA 4.0</td>
+              </tr>
+              <tr>
+                <th scope="row">原创歌曲《月满人间》</th>
+                <td>audio/yuemanrenjian.m4a</td>
+                <td>本站原创（生成式 AI 辅助创作）</td>
+                <td>本站所有</td>
+              </tr>
+              <tr>
+                <th scope="row">短片《月满人间》</th>
+                <td>video/midautumn.mp4</td>
+                <td>本站原创剪辑（素材同上）</td>
+                <td>本站所有</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="4">转载或引用本站原创内容，请注明「月满人间 · 中秋团圆文化记」。</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <p style="margin-top:2rem;font-size:0.8rem;color:#7d8698;">© <span id="year">2026</span> 月满人间 · 中秋团圆文化记　本站为课程学习作品，非商业使用。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">月</span>
+          <span>月满人间<small>中秋团圆文化记</small></span>
+        </a>
+        <p>以月为媒，记录中国人绵延千年的团圆心意。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="origin.html">中秋溯源</a></li>
+          <li><a href="mooncake.html">月饼食事</a></li>
+          <li><a href="gallery.html">影像与短片</a></li>
+          <li><a href="wishes.html">月下寄语</a></li>
+          <li><a href="about.html">关于本站</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>制作与联系</h4>
+        <p>课程：Web 前端开发 · 期末考核作品<br>
+          制作：数字媒体技术 1 班 · 林清和（页面设计、图文整理、音视频制作）<br>
+          邮箱：<a href="mailto:linqinghe@example.com">linqinghe@example.com</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> 月满人间 · 中秋团圆文化记　保留所有权利</span>
+      <span>本站为课程学习作品，素材与音乐来源见「<a href="about.html">关于本站</a>」</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
