@@ -303,6 +303,7 @@ tbody tr:hover td{background:rgba(243,238,228,.055)}
 .film{position:relative;margin-top:8px;box-shadow:var(--shadow-lg);background:#000;border-radius:4px;overflow:hidden}
 .film video{width:100%;aspect-ratio:16/9;background:#000}
 .film-caption{margin-top:14px;font-size:12.5px;color:rgba(243,238,228,.5)}
+.demo-caption{margin-top:14px;font-size:12.5px;color:var(--muted)}
 .photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
 .photo-card{position:relative;overflow:hidden;background:var(--ink-3);border-radius:4px}
 .photo-card img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform 1s var(--ease),filter .5s}
@@ -500,6 +501,7 @@ tbody tr:hover td{background:rgba(243,238,228,.055)}
       <div class="hero-actions">
         <a class="btn btn-light" href="#story">循着月光去看看 <span aria-hidden="true">↓</span></a>
         <a class="btn btn-ghost" href="#music">先听一段月光</a>
+        <a class="btn btn-ghost" href="#demo">观看讲解视频</a>
       </div>
       <div class="hero-meta">
         <div><strong>两千余年</strong>从祭月到团圆</div>
@@ -864,6 +866,24 @@ tbody tr:hover td{background:rgba(243,238,228,.055)}
       </div>
     </div>
   </section>
+
+  <!-- ===== 讲解视频 ===== -->
+  <section class="section" id="demo" aria-labelledby="demo-title">
+    <div class="wrap">
+      <p class="kicker"><span>10</span>VIDEO PRESENTATION</p>
+      <div class="section-head">
+        <h2 id="demo-title">网站功能与设计，<br><em>讲给你听。</em></h2>
+        <p class="lead">通过下面的讲解视频，了解本站的设计思路、页面结构与功能亮点。点击播放即可观看，也可以切换全屏模式。</p>
+      </div>
+      <figure class="film reveal">
+        <video controls preload="metadata" playsinline>
+          <source src="讲解视频.mp4" type="video/mp4">
+          你的浏览器不支持视频播放，请使用最新版的 Edge 或 Chrome 浏览器打开。
+        </video>
+      </figure>
+      <p class="demo-caption">《月满人间》网站作品讲解视频 · 支持播放进度拖动、音量调节与全屏观看</p>
+    </div>
+  </section>
 </main>
 
 <!-- ===== 页脚 ===== -->
@@ -882,6 +902,7 @@ tbody tr:hover td{background:rgba(243,238,228,.055)}
           <li><a href="#guide">赏月指南</a></li>
           <li><a href="#mooncake">月饼食事</a></li>
           <li><a href="#poems">诗词</a></li>
+          <li><a href="#demo">讲解视频</a></li>
           <li><a href="#wishes">月下寄语</a></li>
         </ul>
       </div>
